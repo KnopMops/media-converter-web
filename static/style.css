@@ -1,0 +1,112 @@
+body {
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	min-height: 100vh;
+}
+
+.card {
+	border: none;
+	border-radius: 15px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+	backdrop-filter: blur(10px);
+}
+
+.status-available {
+	color: #28a745;
+	font-weight: bold;
+}
+
+.status-unavailable {
+	color: #dc3545;
+	font-weight: bold;
+}
+
+.btn {
+	border-radius: 8px;
+	transition: all 0.3s ease;
+}
+
+.btn:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.progress {
+	height: 25px;
+	border-radius: 12px;
+}
+
+.progress-bar {
+	border-radius: 12px;
+	background: linear-gradient(45deg, #667eea, #764ba2);
+}
+
+.alert {
+	border-radius: 10px;
+	border: none;
+}
+
+.badge {
+	border-radius: 6px;
+	padding: 6px 10px;
+}
+
+.navbar-brand {
+	font-weight: bold;
+	font-size: 1.5rem;
+}
+
+footer {
+	margin-top: auto;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.card {
+	animation: fadeIn 0.6s ease-out;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+	.container {
+		padding: 0 15px;
+	}
+
+	.btn-group .btn {
+		font-size: 0.8rem;
+		padding: 8px 4px;
+	}
+}
+
+/* Кастомные стили для выпадающего списка */
+.form-select {
+	border-radius: 8px;
+	border: 2px solid #e9ecef;
+	transition: border-color 0.3s ease;
+}
+
+.form-select:focus {
+	border-color: #667eea;
+	box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Стили для инпут файла */
+.form-control[type='file'] {
+	padding: 12px;
+	border: 2px dashed #dee2e6;
+	border-radius: 8px;
+	transition: border-color 0.3s ease;
+}
+
+.form-control[type='file']:hover {
+	border-color: #667eea;
+}
